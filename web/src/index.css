@@ -1,0 +1,2 @@
+:root{font-family:'Segoe UI',Arial,sans-serif;color:#2b2730;background:#faf9fb;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-optical-sizing:auto;font-weight:400;--paper:#faf9fb;--ink:#2b2730;--muted:#817b86;--line:#ebe8ed;--lavender:#e9e1f0;font-synthesis:none}
+*{box-sizing:border-box}body{margin:0;min-width:320px;min-height:100vh}button,a{font:inherit}button{color:inherit}#root{min-height:100vh}

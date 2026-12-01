@@ -1,0 +1,6 @@
+{
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.0",
+    "supabase": "^3.4.0"
+  }
+}
